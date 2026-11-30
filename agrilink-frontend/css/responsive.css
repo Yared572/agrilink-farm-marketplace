@@ -1,0 +1,328 @@
+/* Responsive layout adjustments */
+
+@media (max-width:900px) {
+  .site-header nav {
+    gap: 17px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .equipment-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .equipment-card {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-card .card-image {
+    height: 155px;
+  }
+
+  .quick-search {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .search-form {
+    max-width: none;
+  }
+
+  .hero-note {
+    display: none;
+  }
+
+}
+
+@media (max-width:650px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .announcement {
+    font-size: 9px;
+  }
+
+  .site-header {
+    height: 68px;
+    padding: 0 16px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .site-header nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 18px 22px;
+    box-shadow: var(--shadow);
+    flex-direction: column;
+  }
+
+  .site-header nav.open {
+    display: flex;
+  }
+
+  .header-actions {
+    gap: 2px;
+  }
+
+  .header-actions .btn {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero {
+    height: 535px;
+    background-position: 60% center;
+  }
+
+  .hero-content {
+    width: calc(100% - 38px);
+    padding-top: 75px;
+  }
+
+  .hero h1 {
+    font-size: 51px;
+    letter-spacing: -3px;
+  }
+
+  .hero-content>p {
+    font-size: 12px;
+    max-width: 330px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-trust {
+    margin-top: 35px;
+  }
+
+  .quick-search {
+    width: calc(100% - 24px);
+    padding: 18px 14px;
+  }
+
+  .search-form {
+    gap: 5px;
+    padding-left: 8px;
+  }
+
+  .search-form input {
+    font-size: 10px;
+  }
+
+  .search-form select {
+    max-width: 95px;
+    font-size: 9px;
+  }
+
+  .search-form .btn {
+    padding: 11px;
+    font-size: 10px;
+  }
+
+  .section {
+    padding-top: 62px;
+    padding-bottom: 60px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+
+  .section-heading h2,
+  .benefits h2 {
+    font-size: 34px;
+  }
+
+  .section-heading p {
+    font-size: 11px;
+  }
+
+  .filter-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .inline-search {
+    width: 100%;
+  }
+
+  .inline-search input {
+    flex: 1;
+  }
+
+  .product-grid {
+    gap: 10px;
+  }
+
+  .card-image {
+    height: 140px;
+  }
+
+  .card-body {
+    padding: 11px;
+  }
+
+  .card-body h3 {
+    font-size: 13px;
+  }
+
+  .card-description {
+    font-size: 9px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .card-action {
+    padding: 7px;
+    font-size: 8px;
+  }
+
+  .equipment-section .section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .equipment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-card {
+    grid-template-columns: 42% 58%;
+  }
+
+  .equipment-card .card-image {
+    height: 185px;
+  }
+
+  .benefits {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .heading-aside {
+    font-size: 11px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .benefit-grid article {
+    padding: 20px;
+  }
+
+  .cta {
+    width: calc(100% - 32px);
+    padding: 30px 22px;
+    margin-bottom: 45px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .cta h2 {
+    font-size: 32px;
+  }
+
+  .footer-inner {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .footer-inner p {
+    order: 3;
+    width: 100%;
+    margin: 0;
+  }
+
+  .modal {
+    padding: 25px 19px;
+  }
+
+  .dashboard-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .dashboard-list {
+    min-width: 600px;
+  }
+
+  .dashboard-content {
+    overflow: auto;
+  }
+
+  .dashboard-tabs button {
+    padding: 11px 9px;
+    font-size: 9px;
+  }
+
+}
+
+@media (max-width:600px) {
+  .cart-line {
+    grid-template-columns: 58px minmax(0,1fr);
+  }
+
+  .cart-line img {
+    width: 58px;
+    height: 58px;
+  }
+
+  .cart-line-total {
+    grid-column: 2;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+}
+
+@media (max-width:760px) {
+  .filter-row {
+    flex-wrap: wrap;
+  }
+
+  .filter-input {
+    flex: 1 1 140px;
+    max-width: none;
+  }
+
+  .inline-search {
+    flex: 1 1 100%;
+  }
+
+}
+

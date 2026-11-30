@@ -1,0 +1,51 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Java and Maven build output and local caches
+**/target/
+**/.m2/
+.maven-cache/
+*.class
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend dependencies and generated builds
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+
+# Runtime uploads, local databases, and application logs
+**/uploads/
+**/logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+
+# Local environment and secrets; keep example templates in Git
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/application-local.properties
+**/application-*.local.properties
+**/application-local.yml
+**/application-*.local.yml
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej

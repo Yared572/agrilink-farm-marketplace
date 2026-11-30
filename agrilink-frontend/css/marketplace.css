@@ -1,0 +1,353 @@
+/* Marketplace filters, product cards, and equipment cards */
+
+.section {
+  padding-top: 85px;
+  padding-bottom: 83px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.section-heading h2,
+.benefits h2 {
+  font: 800 clamp(32px,4vw,43px)/1.12 Manrope;
+  letter-spacing: -2px;
+  margin: 0 0 10px;
+  color: var(--forest);
+}
+
+.section-heading p {
+  color: #778379;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 520px;
+}
+
+.text-link {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--forest);
+  padding-bottom: 5px;
+  white-space: nowrap;
+}
+
+.text-link span {
+  font-size: 15px;
+  margin-left: 8px;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.filter-pills {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.filter {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: #6e7b71;
+  border-radius: 30px;
+  padding: 9px 14px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 17px;
+}
+
+.product-card,
+.equipment-card {
+  border: 1px solid #e9ede6;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #fff;
+  transition: .25s;
+  min-width: 0;
+}
+
+.product-card:hover,
+.equipment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.card-image {
+  height: 180px;
+  position: relative;
+  background: #e9eee2;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s;
+}
+
+.product-card:hover .card-image img,
+.equipment-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.tag {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: #fff;
+  border-radius: 30px;
+  padding: 6px 9px;
+  color: var(--forest);
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #879287;
+  font-size: 9px;
+  margin-bottom: 8px;
+}
+
+.card-body h3 {
+  font: 700 15px Manrope;
+  margin: 0 0 6px;
+  color: #24362a;
+}
+
+.card-description {
+  color: #849087;
+  font-size: 10px;
+  line-height: 1.55;
+  height: 32px;
+  overflow: hidden;
+  margin: 0 0 12px;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #eef0eb;
+  padding-top: 11px;
+}
+
+.card-action {
+  border: 0;
+  background: #eef4e3;
+  color: var(--forest);
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 9px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.card-action:hover {
+  background: var(--lime);
+}
+
+.farmer-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #768277;
+  font-size: 9px;
+  margin-top: 11px;
+}
+
+.farmer-avatar {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #e3edcf;
+  display: grid;
+  place-items: center;
+  color: var(--forest);
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.center-action {
+  text-align: center;
+  margin-top: 27px;
+}
+
+.loading-card {
+  grid-column: 1/-1;
+  border: 1px dashed #dce4d8;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  color: #7b897d;
+  font-size: 12px;
+}
+
+.equipment-section {
+  background: var(--forest);
+  color: white;
+}
+
+.equipment-section .section {
+  padding-top: 77px;
+  padding-bottom: 80px;
+}
+
+.equipment-section .section-heading h2 {
+  color: white;
+}
+
+.equipment-section .section-heading p {
+  color: #c1d0c2;
+  max-width: 420px;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.equipment-card {
+  display: grid;
+  grid-template-columns: 43% 57%;
+  background: #244d36;
+  border-color: #41664b;
+  color: white;
+}
+
+.equipment-card .card-image {
+  height: 190px;
+}
+
+.equipment-card .card-body {
+  padding: 17px 15px;
+}
+
+.equipment-card .card-body h3 {
+  color: #fff;
+  font-size: 14px;
+}
+
+.equipment-card .card-description {
+  color: #bdcbbd;
+  height: 47px;
+}
+
+.equipment-card .card-meta {
+  color: #b8c9b7;
+}
+
+.equipment-card .card-bottom {
+  border-color: #49694e;
+}
+
+.equipment-card .price {
+  color: var(--lime);
+}
+
+.equipment-card .price small {
+  color: #c1d0c2;
+}
+
+.equipment-card .card-action {
+  background: var(--lime);
+}
+
+.equipment-card .farmer-line {
+  color: #c3d0c2;
+}
+
+.dark {
+  color: #d4e1d3;
+  border-color: #45644d;
+}
+
+.filter-input {
+  max-width: 190px;
+  min-width: 130px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.equipment-filter-row {
+  margin: 18px 0 24px;
+}
+
+.equipment-filter-row .filter-input {
+  background: rgba(255,255,255,.96);
+}
+
+.listing-contact {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 7px 8px;
+  border-radius: 7px;
+  background: rgba(17,39,27,.86);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.listing-contact span {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.message-listing-btn {
+  margin-top: 9px;
+  padding: 7px 10px;
+  border: 1px solid #dce7d2;
+  border-radius: 7px;
+  background: #f3f7ec;
+  color: var(--forest);
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.message-listing-btn:hover {
+  background: var(--lime);
+}
+
